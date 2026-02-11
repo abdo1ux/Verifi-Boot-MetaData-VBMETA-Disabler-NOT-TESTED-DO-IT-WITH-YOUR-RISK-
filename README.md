@@ -1,0 +1,2 @@
+# Verifi-Boot-MetaData-VBMETA-Disabler-NOT-TESTED-DO-IT-WITH-YOUR-RISK-
+WARNING: THIS TOOL IS NOT TESTED I AM NOT RESBONSIBLE FOR ANY DAMAGE DO IT WITH YOUR RISK . this tool called vbmeta_disbler, its disbale the vrification of boot on android devices. make sure you use the vbmeta.img from your phone stock rom. how to work: 1-copy the vbmeta.img to the tool folder. 2-run the tool. 3-your img will become a disabled img.
